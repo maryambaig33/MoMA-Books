@@ -1,0 +1,117 @@
+import { Book, Category } from './types';
+
+export const BOOKS: Book[] = [
+  {
+    id: '1',
+    title: 'Bauhaus: 1919–1933',
+    author: 'Barry Bergdoll',
+    price: 65.00,
+    category: Category.ART,
+    coverUrl: 'https://picsum.photos/seed/bauhaus/400/550',
+    description: 'A comprehensive overview of the famous German art school that revolutionized modern design.',
+    isBestSeller: true
+  },
+  {
+    id: '2',
+    title: 'The Design of Everyday Things',
+    author: 'Don Norman',
+    price: 24.95,
+    category: Category.DESIGN,
+    coverUrl: 'https://picsum.photos/seed/norman/400/550',
+    description: 'A cognitive scientist\'s take on why some products satisfy while others only frustrate.',
+    isBestSeller: true
+  },
+  {
+    id: '3',
+    title: 'Annie Leibovitz: Wonderland',
+    author: 'Annie Leibovitz',
+    price: 89.95,
+    category: Category.PHOTOGRAPHY,
+    coverUrl: 'https://picsum.photos/seed/annie/400/550',
+    description: 'A visual journey through the world of fashion photography by one of the legends of the field.',
+    isNew: true
+  },
+  {
+    id: '4',
+    title: 'Dieter Rams: As Little Design as Possible',
+    author: 'Sophie Lovell',
+    price: 120.00,
+    category: Category.DESIGN,
+    coverUrl: 'https://picsum.photos/seed/rams/400/550',
+    description: 'A monograph on the influential product designer Dieter Rams and his "less but better" philosophy.',
+  },
+  {
+    id: '5',
+    title: 'Yayoi Kusama: Give Me Love',
+    author: 'Yayoi Kusama',
+    price: 45.00,
+    category: Category.ART,
+    coverUrl: 'https://picsum.photos/seed/kusama/400/550',
+    description: 'Featuring the artist\'s signature polka dots and pumpkins, exploring themes of infinite love.',
+  },
+  {
+    id: '6',
+    title: 'Modern Architecture: A Critical History',
+    author: 'Kenneth Frampton',
+    price: 35.50,
+    category: Category.ARCHITECTURE,
+    coverUrl: 'https://picsum.photos/seed/arch/400/550',
+    description: 'The definitive textbook on modern architecture, covering movements from the late 19th century to today.',
+  },
+  {
+    id: '7',
+    title: 'Pantone: The Twentieth Century in Color',
+    author: 'Leatrice Eiseman',
+    price: 40.00,
+    category: Category.DESIGN,
+    coverUrl: 'https://picsum.photos/seed/pantone/400/550',
+    description: 'A visual tour of the colors that defined the 20th century, decade by decade.',
+  },
+  {
+    id: '8',
+    title: 'Seeing Things',
+    author: 'Joel Meyerowitz',
+    price: 22.00,
+    category: Category.KIDS,
+    coverUrl: 'https://picsum.photos/seed/kids1/400/550',
+    description: 'A guide to photography for young people, encouraging them to look closely at the world.',
+    isNew: true
+  },
+  {
+    id: '9',
+    title: 'Virgil Abloh: Figures of Speech',
+    author: 'Virgil Abloh',
+    price: 65.00,
+    category: Category.FASHION,
+    coverUrl: 'https://picsum.photos/seed/abloh/400/550',
+    description: 'A catalog accompanying the first museum exhibition devoted to the work of Virgil Abloh.',
+  },
+  {
+    id: '10',
+    title: 'Magritte: The Mystery of the Ordinary',
+    author: 'Anne Umland',
+    price: 55.00,
+    category: Category.ART,
+    coverUrl: 'https://picsum.photos/seed/magritte/400/550',
+    description: 'Exploring the surrealist years of René Magritte and his quest to make the familiar strange.',
+  },
+  {
+    id: '11',
+    title: 'Case Study Houses',
+    author: 'Elizabeth Smith',
+    price: 70.00,
+    category: Category.ARCHITECTURE,
+    coverUrl: 'https://picsum.photos/seed/case/400/550',
+    description: 'Documentation of the famous program to design inexpensive and efficient model homes.',
+  },
+  {
+    id: '12',
+    title: 'Matisse: The Cut-Outs',
+    author: 'Karl Buchberg',
+    price: 60.00,
+    category: Category.ART,
+    coverUrl: 'https://picsum.photos/seed/matisse/400/550',
+    description: 'The groundbreaking "drawing with scissors" technique developed by Henri Matisse in his final years.',
+    isBestSeller: true
+  }
+];
